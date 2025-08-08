@@ -1,0 +1,73 @@
+Item,Location,Time,Season,Weather,Sell Price
+Pufferfish,"Ocean, Ginger Island",12pm - 4pm,Summer,Sun,200
+Anchovy,Ocean,Any,"Spring, Fall",Any,30
+Tuna,"Ocean, Ginger Island",6am - 7pm,"Summer, Winter, All: Ginger Island(except Island North)",Any,100
+Sardine,Ocean,6am - 7pm,"Spring, Fall, Winter",Any,40
+Bream,River,6pm - 2am,All,Any,45
+Largemouth Bass,"Mountain Lake, Wilderness Farm",6am - 7pm,All,Any,100
+Smallmouth Bass,"Town River, Forest Pond",Any,"Spring, Fall",Any,50
+Rainbow Trout,"River, Mountain Lake","6am - 7pm, Anytime during Trout Derby",Summer,"Sun, Any during Trout Derby",65
+Salmon,River,"6am - 7pm, Any in Waterfalls",Fall,Any,75
+Walleye,"River, Mountain Lake, Forest Pond, Forest Farm Pond",12pm - 2am,"Fall, Winter with Rain Totem",Rain,105
+Perch,"River, Mountain Lake, Forest Pond",Any,Winter,Any,55
+Carp,"Mountain Lake, Secret Woods, The Sewers, Mutant Bug Lair",Any,"Spring, Summer, Fall: in The Mountain Lake, All: in Secret Woods,The Sewers, or Mutant Bug Lair",Any,30
+Catfish,"River , Secret Woods, Witch's Swamp",6am - 12am,"Spring, Fall: Secret Woods/Witch's Swamp, Spring, Summer, Fall: Only with Rain Totem, Winter",Rain,200
+Pike,"River , Forest Pond",Any,"Summer, Winter",Any,100
+Sunfish,River,6am - 7pm,"Spring, Summer","Sun, Wind",30
+Red Mullet,Ocean,6am - 7pm,"Summer, Winter",Any,75
+Herring,Ocean,Any,"Spring, Winter",Any,30
+Eel,Ocean,4pm - 2am,"Spring, Fall",Rain,85
+Octopus,"The Beach, Ginger Island,  Submarine at Night Market","6am - 1pm, Anytime during Night Market Submarine Ride (5pm - 2am)","Summer, Winter:during Night Market (15-17), All: (Ginger Island)",Any,150
+Red Snapper,"Ocean, Beach Farm",6am - 7pm,"Summer, Fall, Winter: with Rain Totem",Rain,50
+Squid,Ocean,"6pm - 2am, Anytime duringSquidFest",Winter,Any,80
+Seaweed,"Fishing Pole: Ocean, Foraging:The Beach, Garbage Cans, Fish Pond, The ""Dangerous Mines""",Any,All,Any,20
+Green Algae,"Fishing Pole: freshwater, Green Slimes, Garbage Cans, Fish Pond, Cat",Any,All,Any,15
+Sea Cucumber,"Ocean,  Submarine at Night Market","6am - 7pm, Anytime during Night Market (5pm - 2am)","Fall, Winter",Any,75
+Super Cucumber,"Ocean, Ginger Island,  Submarine at Night Market","6pm - 2am, Anytime during Night Market (5pm - 2am)","Summer, Fall, Winter: during Night Market (15-17)",Any,250
+Ghostfish,The Mines,Any,All,Any,45
+White Algae,"The Mines, The Sewers, Mutant Bug Lair, Witch's Swamp",Any,All,Any,25
+Stonefish,Floor 20 of The Mines,Any,All,Any,300
+Crimsonfish,Ocean,Any,Summer,Any,1500
+Angler,Pelican Town,Any,Fall,Any,900
+Ice Pip,"The Mines, Floor 60",Any,All,Any,500
+Lava Eel,"Floor 100 of The Mines, Volcano Caldera",Any,All,Any,700
+Legend,Mountain Lake,Any,Spring,Rain,5000
+Sandfish,The Desert,6am - 8pm,All,Any,75
+Scorpion Carp,The Desert,6am - 8pm,All,Any,150
+Flounder,"Ocean, Ginger Island",6am - 8pm,"Spring, Summer",Any,100
+Midnight Carp,"Mountain Lake, Forest Pond, Ginger Island North&West(freshwater)",10pm - 2am,"Fall, Winter",Any,150
+Clam,"Crab Pot:Saltwater, Foraging:The Beach, Foraging:Dangerous Mines, Turtle",Any,All,Any,50
+Mutant Carp,The Sewers,Any,All,Any,1000
+Sturgeon,Mountain Lake,6am - 7pm,"Summer, Winter",Any,200
+Tiger Trout,River,6am - 7pm,"Fall, Winter",Any,150
+Bullhead,Mountain Lake,Any,All,Any,75
+Tilapia,"Ocean, Ginger Island",6am - 2pm,"Summer, Fall",Any,75
+Chub,"Mountain Lake, Forest River",Any,All,Any,50
+Dorado,Forest River,6am - 7pm,Summer,Any,100
+Albacore,Ocean,"6am - 11am, 6pm - 2am","Fall, Winter",Any,75
+Shad,River,9am - 2am,"Spring, Summer, Fall",Rain,60
+Lingcod,"River , Mountain Lake",Any,Winter,Any,120
+Halibut,Ocean,"6am - 11am, 7pm - 2am","Spring, Summer, Winter",Any,80
+Lobster,"Crab Pot:Saltwater, Turtle, Statue of Endless Fortune",Any,All,Any,120
+Crayfish,"Crab Pot:Freshwater, Turtle",Any,All,Any,75
+Crab,"Crab Pot:Saltwater, Monster Drops:Rock Crab, Lava Crab Turtle",Any,All,Any,100
+Cockle,"Crab Pot:Saltwater, Foraging:The Beach Turtle",Any,All,Any,50
+Mussel,"Crab Pot:Saltwater, Foraging:The Beach, Mussel Node, Turtle",Any,All,Any,30
+Shrimp,Crab Pot:Saltwater,Any,All,Any,60
+Snail,Crab Pot:Freshwater,Any,All,Any,65
+Periwinkle,Crab Pot:Freshwater,Any,All,Any,20
+Oyster,"Crab Pot:Saltwater, Foraging:The Beach",Any,All,Any,40
+Woodskip,"Secret Woods, Forest Farm",Any,All,Any,75
+Glacierfish,Cindersap Forest,Any,Winter,Any,1000
+Void Salmon,Witch's Swamp,Any,All,Any,150
+Slimejack,Mutant Bug Lair,Any,All,Any,100
+Midnight Squid,Submarine at Night Market,Anytime during Night Market(5pm - 2am),Winter,Any,100
+Spook Fish,Submarine at Night Market,Anytime during Night Market(5pm - 2am),Winter,Any,220
+Blobfish,Submarine at Night Market,Anytime during Night Market(5pm - 2am),Winter,Any,500
+Stingray,Pirate Cove,Any,All,Any,180
+Lionfish,Ginger Island,Any,All,Any,100
+Blue Discus,Ginger Island,Any,All,Any,120
+River Jelly,"Fishing Pole, Midnight Carp Fish Pond, Bookseller, Cat",Any,All,Any,125
+Cave Jelly,"Fishing Pole, Lava Eel Fish Pond, Bookseller, Turtle",Any,All,Any,180
+Sea Jelly,"Fishing Pole, Flounder Fish Pond, Bookseller, Turtle",Any,All,Any,200
+Goby,Cindersap Forest Waterfalls,Any,All,Any,150

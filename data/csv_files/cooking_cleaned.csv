@@ -1,0 +1,84 @@
+Item,Source,Recipie Source,Ingredients,Sell Price
+Fried Egg,Cooking,Starter,Egg (1),35
+Omelet,Cooking,"The Queen of Sauce (28 Spring, Year 1), Stardrop Saloon for 100g","Egg (1), Milk (1)",125
+Salad,"Cooking, The Saloon",Emily (Mail - 3+ ),"Leek (1), Dandelion (1), Vinegar (1)",110
+Cheese Cauliflower,Cooking,Pam (Mail - 3+ ),"Cauliflower (1), Cheese (1)",300
+Baked Fish,Cooking,"The Queen of Sauce (7 Summer, Year 1)","Sunfish (1), Bream (1), Wheat Flour (1)",100
+Parsnip Soup,Cooking,Caroline (Mail - 3+ ),"Parsnip (1), Milk (1), Vinegar (1)",120
+Vegetable Medley,Cooking,Caroline (Mail - 7+ ),"Tomato (1), Beet (1)",120
+Complete Breakfast,Cooking,"The Queen of Sauce (21 Spring, Year 2)","Fried Egg (1), Milk (1), Hashbrowns (1), Pancakes (1)",350
+Fried Calamari,Cooking,Jodi (Mail - 3+ ),"Squid (1), Wheat Flour (1), Oil (1)",150
+Strange Bun,"Cooking, Shadow Brute (4%), Spider (4%)",Shane (Mail - 7+ ),"Wheat Flour (1), Periwinkle (1), Void Mayonnaise (1)",225
+Lucky Lunch,Cooking,"The Queen of Sauce (28 Spring, Year 2)","Sea Cucumber (1), Tortilla (1), Blue Jazz (1)",250
+Fried Mushroom,Cooking,Demetrius (Mail - 3+ ),"Common Mushroom (1), Morel (1), Oil (1)",200
+Pizza,"Cooking, The Saloon","The Queen of Sauce (7 Spring, Year 2)","Wheat Flour (1), Tomato (1), Cheese (1)",300
+Bean Hotpot,Cooking,Clint (Mail - 7+ ),Green Bean (2),100
+Glazed Yams,Cooking,"The Queen of Sauce (21 Fall, Year 1)","Yam (1), Sugar (1)",200
+Carp Surprise,Cooking,"The Queen of Sauce (7 Summer, Year 2)",Carp (4),150
+Hashbrowns,Cooking,"The Queen of Sauce (14 Spring, Year 2), Stardrop Saloon for 50g","Potato (1), Oil (1)",120
+Pancakes,Cooking,"The Queen of Sauce (14 Summer, Year 1), Stardrop Saloon for 100g","Wheat Flour (1), Egg (1)",80
+Salmon Dinner,Cooking,Gus (Mail - 3+ ),"Salmon (1), Amaranth (1), Kale (1)",300
+Fish Taco,"Cooking, Golden Fishing , Treasure Chests",Linus (Mail - 7+ ),"Tuna (1), Tortilla (1), Red Cabbage (1), Mayonnaise (1)",500
+Moss Soup,Cooking,Foraging Level 3,Moss (20),80
+Crispy Bass,Cooking,Kent (Mail - 3+ ),"Largemouth Bass (1), Wheat Flour (1), Oil (1)",150
+Pepper Poppers,"Cooking, Bookseller",Shane (Mail - 3+ ),"Hot Pepper (1), Cheese (1)",200
+Bread,"Cooking, The Saloon","The Queen of Sauce (28 Summer, Year 1)",Wheat Flour (1),60
+Tom Kha Soup,Cooking,Sandy (Mail - 7+ ),,250
+Trout Soup,"Cooking, Fish Shop for 250g","The Queen of Sauce (14 Fall, Year 1)","Rainbow Trout (1), Green Algae (1)",100
+Chocolate Cake,"Cooking, 2,500 Bundle","The Queen of Sauce (14 Winter, Year 1)","Wheat Flour (1), Sugar (1), Egg (1)",200
+Pink Cake,"Cooking, Chef's Bundle, Letter from mom, Big Slimes drop (0.1%)","The Queen of Sauce (21 Summer, Year 2)","Melon (1), Wheat Flour (1), Sugar (1), Egg (1)",480
+Rhubarb Pie,Cooking,Marnie (Mail - 7+ ),"Rhubarb (1), Wheat Flour (1), Sugar (1)",400
+Cookie,Cooking,Evelyn (4-heart event),"Wheat Flour (1), Sugar (1), Egg (1)",140
+Spaghetti,"Cooking, The Saloon",Lewis (Mail - 3+ ),"Wheat Flour (1), Tomato (1)",120
+Fried Eel,Cooking,George (Mail - 3+ ),"Eel (1), Oil (1)",120
+Spicy Eel,"Cooking, Desert Trader, Bookseller, Serpent, Lava Eel Fish Pond, Mystery Box, Mayor's Manor",George (Mail - 7+ ),"Eel (1), Hot Pepper (1)",175
+Sashimi,Cooking,Linus (Mail - 3+ ),Any Fish (1),75
+Maki Roll,Cooking,"The Queen of Sauce (21 Summer, Year 1), Stardrop Saloon for 300g","Any Fish (1), Seaweed (1), Rice (1)",220
+Tortilla,Cooking,"The Queen of Sauce (7 Fall, Year 1), Stardrop Saloon for 100g",Corn (1),50
+Red Plate,Cooking,Emily (Mail - 7+ ),"Red Cabbage (1), Radish (1)",400
+Eggplant Parmesan,Cooking,Lewis (Mail - 7+ ),"Eggplant (1), Tomato (1)",200
+Rice Pudding,Cooking,Evelyn (Mail - 7+ ),"Milk (1), Sugar (1), Rice (1)",260
+Ice Cream,"Cooking, Ice Cream Stand, Oasis",Jodi (Mail - 7+ ),"Milk (1), Sugar (1)",120
+Blueberry Tart,Cooking,Pierre (Mail - 3+ ),"Blueberry (1), Wheat Flour (1), Sugar (1), Egg (1)",150
+Autumn's Bounty,"Cooking, Exotic Foraging Bundle",Demetrius (Mail - 7+ ),"Yam (1), Pumpkin (1)",350
+Pumpkin Soup,Cooking,Robin (Mail - 7+ ),"Pumpkin (1), Milk (1)",300
+Super Meal,Cooking,Kent (Mail - 7+ ),"Bok Choy (1), Cranberries (1), Artichoke (1)",220
+Cranberry Sauce,Cooking,Gus (Mail - 7+ ),"Cranberries (1), Sugar (1)",120
+Stuffing,"Cooking, Festival of Ice, Bookseller",Pam (Mail - 7+ ),"Bread (1), Cranberries (1), Hazelnut (1)",165
+Farmer's Lunch,Cooking,Farming Level 3,"Omelet (1), Parsnip (1)",150
+Survival Burger,Cooking,Foraging Level 8,"Bread (1), Cave Carrot (1), Eggplant (1)",180
+Dish O' The Sea,"Cooking, Mystery Box, Golden Mystery Box",Fishing Level 3,"Sardine (2), Hashbrowns (1)",220
+Miner's Treat,"Cooking, Dwarf, Mummy drop",Mining Level 3,"Cave Carrot (2), Sugar (1), Milk (1)",200
+Roots Platter,Cooking,Combat Level 3,"Cave Carrot (1), Winter Root (1)",100
+Triple Shot Espresso,"Cooking, Museum donation, Desert Trader, Trout Derby festival, SquidFest festival, Mystery Box, Golden Mystery Box","Stardrop Saloon for 5,000g",Coffee (3),450
+Seafoam Pudding,"Cooking, SquidFest festival, Dance of the Moonlight Jellies, Turtle",Fishing (Level 9),"Flounder (1), Midnight Carp (1), Squid Ink (1)",300
+Algae Soup,"Cooking, Mutant Grub drop",Clint (Mail - 3+ ),Green Algae (4),100
+Pale Broth,Cooking,Marnie (Mail - 3+ ),White Algae (2),150
+Plum Pudding,Cooking,"The Queen of Sauce (7 Winter, Year 1)","Wild Plum (2), Wheat Flour (1), Sugar (1)",260
+Artichoke Dip,Cooking,"The Queen of Sauce (28 Fall, Year 1)","Artichoke (1), Milk (1)",210
+Stir Fry,Cooking,"The Queen of Sauce (7 Spring, Year 1)","Cave Carrot (1), Common Mushroom (1), Kale (1), Oil (1)",335
+Roasted Hazelnuts,Cooking,"The Queen of Sauce (28 Summer, Year 2)",Hazelnut (3),270
+Pumpkin Pie,Cooking,"The Queen of Sauce (21 Winter, Year 1)","Pumpkin (1), Wheat Flour (1), Milk (1), Sugar (1)",385
+Radish Salad,Cooking,"The Queen of Sauce (21 Spring, Year 1)","Oil (1), Vinegar (1), Radish (1)",300
+Fruit Salad,Cooking,"The Queen of Sauce (7 Fall, Year 2)","Blueberry (1), Melon (1), Apricot (1)",450
+Blackberry Cobbler,Cooking,"The Queen of Sauce (14 Fall, Year 2)","Blackberry (2), Sugar (1), Wheat Flour (1)",260
+Cranberry Candy,Cooking,"The Queen of Sauce (28 Winter, Year 1)","Cranberries (1), Apple (1), Sugar (1)",175
+Bruschetta,Cooking,"The Queen of Sauce (21 Winter, Year 2)","Bread (1), Oil (1), Tomato (1)",210
+Coleslaw,Cooking,"The Queen of Sauce (14 Spring, Year 1)","Red Cabbage (1), Vinegar (1), Mayonnaise (1)",345
+Fiddlehead Risotto,Cooking,"The Queen of Sauce (28 Fall, Year 2)","Oil (1), Fiddlehead Fern (1), Garlic (1)",350
+Poppyseed Muffin,Cooking,"The Queen of Sauce (7 Winter, Year 2)","Poppy (1), Wheat Flour (1), Sugar (1)",250
+Chowder,Cooking,Willy (Mail - 3+ ),"Clam (1), Milk (1)",135
+Fish Stew,"Cooking, Golden Fishing, Treasure Chests",Willy (Mail - 7+ ),"Crayfish (1), Mussel (1), Periwinkle (1), Tomato (1)",175
+Escargot,Cooking,Willy (Mail - 5+ ),"Snail (1), Garlic (1)",125
+Lobster Bisque,Cooking,The Queen of Sauce,"Lobster (1), Milk (1)",205
+Maple Bar,Cooking,The Queen of Sauce,"Maple Syrup (1), Sugar (1), Wheat Flour (1)",300
+Crab Cakes,Cooking Iridium Crab (50%),The Queen of Sauce,"Crab (1), Wheat Flour (1), Egg (1), Oil (1)",275
+Shrimp Cocktail,"Cooking, Golden Fishing Treasure Chests",The Queen of Sauce,"Tomato (1), Shrimp (1), Wild Horseradish (1)",160
+Ginger Ale,Cooking,"Dwarf Shop in Volcano Dungeon for 1,000g","Ginger (3), Sugar (1)",200
+Banana Pudding,Cooking,Island Trader for Bone Fragment (30),"Banana (1), Milk (1) (Any), Sugar (1)",260
+Mango Sticky Rice,Cooking,Leo (Mail - 7+ ),"Mango (1), Coconut (1), Rice (1)",250
+Poi,Cooking,Leo (Mail - 3+ ),Taro Root (4),400
+Tropical Curry,Cooking,"Ginger Island Resort for 2,000g","Coconut (1), Pineapple (1), Hot Pepper (1)",500
+Squid Ink Ravioli,Cooking,Combat Level 9,"Squid Ink (1), Wheat Flour (1), Tomato (1)",150
+Moss Soup,Cooking,Foraging Level 3,Moss (20),80
+Field Snack, Crafting, Foraging Level 1,"Acorn (1), Maple Seed (1), Pinecone (1)", 20

@@ -1,0 +1,326 @@
+villager,item,sell_price,sell_price_percentile
+Abigail,Pumpkin,320,0.13
+Abigail,Pumpkin,320,0.13
+Abigail,Banana Pudding,260,0.27
+Abigail,Blackberry Cobbler,260,0.27
+Abigail,Chocolate Cake,200,0.53
+Abigail,Chocolate Cake,200,0.53
+Abigail,Pufferfish,200,0.53
+Abigail,Pufferfish,200,0.53
+Abigail,Spicy Eel,175,0.87
+Abigail,Spicy Eel,175,0.87
+Abigail,Spicy Eel,175,0.87
+Abigail,Spicy Eel,175,0.87
+Abigail,Spicy Eel,175,0.87
+Abigail,Amethyst,100,1.0
+Abigail,Amethyst,100,1.0
+Alex,Complete Breakfast,350,0.5
+Alex,Salmon Dinner,300,1.0
+Caroline,Fish Taco,500,0.4
+Caroline,Tropical Curry,500,0.4
+Caroline,Green Tea,100,0.6
+Caroline,Summer Spangle,90,1.0
+Caroline,Summer Spangle,90,1.0
+Clint,Iridium Bar,1000,0.12
+Clint,Iridium Bar,1000,0.12
+Clint,Fiddlehead Risotto,350,0.18
+Clint,Emerald,250,0.47
+Clint,Emerald,250,0.47
+Clint,Gold Bar,250,0.47
+Clint,Ruby,250,0.47
+Clint,Ruby,250,0.47
+Clint,Artichoke Dip,210,0.53
+Clint,Jade,200,0.65
+Clint,Jade,200,0.65
+Clint,Aquamarine,180,0.76
+Clint,Aquamarine,180,0.76
+Clint,Amethyst,100,0.88
+Clint,Amethyst,100,0.88
+Clint,Topaz,80,1.0
+Clint,Topaz,80,1.0
+Demetrius,Rice Pudding,260,0.17
+Demetrius,Ice Cream,120,0.83
+Demetrius,Ice Cream,120,0.83
+Demetrius,Ice Cream,120,0.83
+Demetrius,Strawberry,120,0.83
+Demetrius,Bean Hotpot,100,1.0
+Dwarf,Lava Eel,700,0.13
+Dwarf,Lava Eel,700,0.13
+Dwarf,Emerald,250,0.4
+Dwarf,Emerald,250,0.4
+Dwarf,Ruby,250,0.4
+Dwarf,Ruby,250,0.4
+Dwarf,Jade,200,0.6
+Dwarf,Jade,200,0.6
+Dwarf,Lemon Stone,200,0.6
+Dwarf,Aquamarine,180,0.73
+Dwarf,Aquamarine,180,0.73
+Dwarf,Amethyst,100,0.87
+Dwarf,Amethyst,100,0.87
+Dwarf,Topaz,80,1.0
+Dwarf,Topaz,80,1.0
+Elliott,Crab Cakes,275,0.25
+Elliott,Crab Cakes,275,0.25
+Elliott,Duck Feather,250,0.5
+Elliott,Tom Kha Soup,250,0.5
+Elliott,Pomegranate,140,0.63
+Elliott,Lobster,120,0.75
+Elliott,Squid Ink,110,1.0
+Elliott,Squid Ink,110,1.0
+Emily,Cloth,470,0.07
+Emily,Wool,340,0.13
+Emily,Emerald,250,0.4
+Emily,Emerald,250,0.4
+Emily,Ruby,250,0.4
+Emily,Ruby,250,0.4
+Emily,Jade,200,0.53
+Emily,Jade,200,0.53
+Emily,Aquamarine,180,0.73
+Emily,Aquamarine,180,0.73
+Emily,Survival Burger,180,0.73
+Emily,Amethyst,100,0.87
+Emily,Amethyst,100,0.87
+Emily,Topaz,80,1.0
+Emily,Topaz,80,1.0
+Evelyn,Diamond,750,0.15
+Evelyn,Diamond,750,0.15
+Evelyn,Raisins,600,0.23
+Evelyn,Fairy Rose,290,0.38
+Evelyn,Fairy Rose,290,0.38
+Evelyn,Chocolate Cake,200,0.54
+Evelyn,Chocolate Cake,200,0.54
+Evelyn,Stuffing,165,0.77
+Evelyn,Stuffing,165,0.77
+Evelyn,Stuffing,165,0.77
+Evelyn,Beet,100,0.85
+Evelyn,Tulip,30,1.0
+Evelyn,Tulip,30,1.0
+George,Fried Mushroom,200,0.5
+George,Leek,60,1.0
+Gus,Diamond,750,0.33
+Gus,Diamond,750,0.33
+Gus,Fish Taco,500,0.67
+Gus,Tropical Curry,500,0.67
+Gus,Escargot,125,0.83
+Gus,Orange,100,1.0
+Haley,Pink Cake,480,0.33
+Haley,Pink Cake,480,0.33
+Haley,Pink Cake,480,0.33
+Haley,Pink Cake,480,0.33
+Haley,Fruit Salad,450,0.42
+Haley,Coconut,100,0.67
+Haley,Coconut,100,0.67
+Haley,Coconut,100,0.67
+Haley,Sunflower,80,1.0
+Haley,Sunflower,80,1.0
+Haley,Sunflower,80,1.0
+Haley,Sunflower,80,1.0
+Harvey,Truffle Oil,1065,0.33
+Harvey,Super Meal,220,0.67
+Harvey,Pickles,0,1.0
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Strange Doll,1000,0.57
+Jas,Pink Cake,480,0.71
+Jas,Pink Cake,480,0.71
+Jas,Pink Cake,480,0.71
+Jas,Pink Cake,480,0.71
+Jas,Fairy Rose,290,0.79
+Jas,Fairy Rose,290,0.79
+Jas,Plum Pudding,260,0.82
+Jas,Ancient Doll,60,1.0
+Jas,Ancient Doll,60,1.0
+Jas,Ancient Doll,60,1.0
+Jas,Ancient Doll,60,1.0
+Jas,Ancient Doll,60,1.0
+Jodi,Diamond,750,0.2
+Jodi,Diamond,750,0.2
+Jodi,Rhubarb Pie,400,0.3
+Jodi,Chocolate Cake,200,0.6
+Jodi,Chocolate Cake,200,0.6
+Jodi,Eggplant Parmesan,200,0.6
+Jodi,Crispy Bass,150,0.7
+Jodi,Fried Eel,120,0.9
+Jodi,Vegetable Medley,120,0.9
+Jodi,Pancakes,80,1.0
+Kent,Fiddlehead Risotto,350,0.5
+Kent,Roasted Hazelnuts,270,1.0
+Krobus,Iridium Bar,1000,0.22
+Krobus,Iridium Bar,1000,0.22
+Krobus,Diamond,750,0.44
+Krobus,Diamond,750,0.44
+Krobus,Pumpkin,320,0.67
+Krobus,Pumpkin,320,0.67
+Krobus,Void Mayonnaise,275,0.78
+Krobus,Void Egg,65,0.89
+Krobus,Wild Horseradish,50,1.0
+Leah,Truffle,625,0.33
+Leah,Truffle,625,0.33
+Leah,Truffle,625,0.33
+Leah,Goat Cheese,400,0.44
+Leah,Stir Fry,335,0.56
+Leah,Poppyseed Muffin,250,0.67
+Leah,Vegetable Medley,120,0.78
+Leah,Salad,110,1.0
+Leah,Salad,110,1.0
+Leo,Ostrich Egg,600,0.2
+Leo,Poi,400,0.4
+Leo,Duck Feather,250,0.6
+Leo,Mango,130,1.0
+Leo,Mango,130,1.0
+Lewis,Autumn's Bounty,350,0.29
+Lewis,Autumn's Bounty,350,0.29
+Lewis,Glazed Yams,200,0.43
+Lewis,Vegetable Medley,120,0.57
+Lewis,Green Tea,100,0.71
+Lewis,Hot Pepper,40,1.0
+Lewis,Hot Pepper,40,1.0
+Linus,Dish O' The Sea,220,0.22
+Linus,Dish O' The Sea,220,0.22
+Linus,Yam,160,0.44
+Linus,Yam,160,0.44
+Linus,Blueberry Tart,150,0.56
+Linus,Coconut,100,0.89
+Linus,Coconut,100,0.89
+Linus,Coconut,100,0.89
+Linus,Cactus Fruit,75,1.0
+Marnie,Diamond,750,0.25
+Marnie,Diamond,750,0.25
+Marnie,Pink Cake,480,0.75
+Marnie,Pink Cake,480,0.75
+Marnie,Pink Cake,480,0.75
+Marnie,Pink Cake,480,0.75
+Marnie,Pumpkin Pie,385,0.88
+Marnie,Farmer's Lunch,150,1.0
+Maru,Radioactive Bar,3000,0.05
+Maru,Iridium Bar,1000,0.14
+Maru,Iridium Bar,1000,0.14
+Maru,Diamond,750,0.24
+Maru,Diamond,750,0.24
+Maru,Battery Pack,500,0.33
+Maru,Battery Pack,500,0.33
+Maru,Rhubarb Pie,400,0.38
+Maru,Cheese Cauliflower,300,0.43
+Maru,Gold Bar,250,0.48
+Maru,Dwarf Gadget,200,0.86
+Maru,Dwarf Gadget,200,0.86
+Maru,Dwarf Gadget,200,0.86
+Maru,Miner's Treat,200,0.86
+Maru,Miner's Treat,200,0.86
+Maru,Miner's Treat,200,0.86
+Maru,Pepper Poppers,200,0.86
+Maru,Pepper Poppers,200,0.86
+Maru,Cauliflower,175,0.95
+Maru,Cauliflower,175,0.95
+Maru,Strawberry,120,1.0
+Pam,Mead,300,0.3
+Pam,Mead,300,0.3
+Pam,Pale Ale,300,0.3
+Pam,Beer,200,0.6
+Pam,Beer,200,0.6
+Pam,Glazed Yams,200,0.6
+Pam,Parsnip Soup,120,0.7
+Pam,Cactus Fruit,75,0.8
+Pam,Parsnip,35,1.0
+Pam,Parsnip,35,1.0
+Penny,Diamond,750,0.15
+Penny,Diamond,750,0.15
+Penny,Red Plate,400,0.23
+Penny,Emerald,250,0.69
+Penny,Emerald,250,0.69
+Penny,Melon,250,0.69
+Penny,Melon,250,0.69
+Penny,Poppyseed Muffin,250,0.69
+Penny,Tom Kha Soup,250,0.69
+Penny,Poppy,140,0.85
+Penny,Poppy,140,0.85
+Penny,Roots Platter,100,0.92
+Penny,Sandfish,75,1.0
+Pierre,Fried Calamari,150,1.0
+Robin,Goat Cheese,400,0.25
+Robin,Peach,140,0.5
+Robin,Spaghetti,120,1.0
+Robin,Spaghetti,120,1.0
+Sam,Maple Bar,300,0.6
+Sam,Pizza,300,0.6
+Sam,Pizza,300,0.6
+Sam,Tigerseye,275,0.8
+Sam,Cactus Fruit,75,1.0
+Sandy,Mango Sticky Rice,250,0.14
+Sandy,Crocus,60,0.43
+Sandy,Crocus,60,0.43
+Sandy,Sweet Pea,50,0.71
+Sandy,Sweet Pea,50,0.71
+Sandy,Daffodil,30,1.0
+Sandy,Daffodil,30,1.0
+Sebastian,Pumpkin Soup,300,0.2
+Sebastian,Obsidian,200,0.4
+Sebastian,Frozen Tear,75,0.8
+Sebastian,Sashimi,75,0.8
+Sebastian,Void Egg,65,1.0
+Shane,Pizza,300,0.25
+Shane,Pizza,300,0.25
+Shane,Beer,200,0.75
+Shane,Beer,200,0.75
+Shane,Pepper Poppers,200,0.75
+Shane,Pepper Poppers,200,0.75
+Shane,Hot Pepper,40,1.0
+Shane,Hot Pepper,40,1.0
+Vincent,Pink Cake,480,0.36
+Vincent,Pink Cake,480,0.36
+Vincent,Pink Cake,480,0.36
+Vincent,Pink Cake,480,0.36
+Vincent,Ginger Ale,200,0.45
+Vincent,Cranberry Candy,175,0.55
+Vincent,Grape,80,0.82
+Vincent,Grape,80,0.82
+Vincent,Grape,80,0.82
+Vincent,Snail,65,1.0
+Vincent,Snail,65,1.0
+Willy,Iridium Bar,1000,0.08
+Willy,Iridium Bar,1000,0.08
+Willy,Diamond,750,0.17
+Willy,Diamond,750,0.17
+Willy,Pumpkin,320,0.25
+Willy,Pumpkin,320,0.25
+Willy,Mead,300,0.33
+Willy,Mead,300,0.33
+Willy,Gold Bar,250,0.38
+Willy,Catfish,200,0.71
+Willy,Catfish,200,0.71
+Willy,Catfish,200,0.71
+Willy,Catfish,200,0.71
+Willy,Catfish,200,0.71
+Willy,Catfish,200,0.71
+Willy,Sturgeon,200,0.71
+Willy,Sturgeon,200,0.71
+Willy,Octopus,150,0.83
+Willy,Octopus,150,0.83
+Willy,Octopus,150,0.83
+Willy,Sea Cucumber,75,1.0
+Willy,Sea Cucumber,75,1.0
+Willy,Sea Cucumber,75,1.0
+Willy,Sea Cucumber,75,1.0
+Wizard,Purple Mushroom,250,0.8
+Wizard,Purple Mushroom,250,0.8
+Wizard,Purple Mushroom,250,0.8
+Wizard,Super Cucumber,250,0.8
+Wizard,Super Cucumber,250,0.8
+Wizard,Super Cucumber,250,0.8
+Wizard,Super Cucumber,250,0.8
+Wizard,Super Cucumber,250,0.8
+Wizard,Void Essence,50,0.9
+Wizard,Solar Essence,40,1.0

@@ -1,0 +1,44 @@
+Item,Artifact Spots,Monster Drops,Source,Sell Price
+Dwarf Scroll I,N/A,"Bat(0.5%), Bug(0.5%), Cave Fly(0.5%), Duggy(0.5%), Green Slime(0.5%), Grub(0.5%), Rock Crab(0.5%), Stone Golem(0.5%)","Tillingin, The Minesor, Skull Cavern(any floor) (0.16%)",1
+Dwarf Scroll II,N/A,"Blue Slime(0.5%), Dust Sprite(0.5%), Frost Bat(0.5%), Ghost(0.5%)","Tillingin, The Mines(floor 1-39) (0.1%)",1
+Dwarf Scroll III,N/A,"Blue Slime(1.5%), Red Slime(0.5%), Purple Slime(0.5%), Copper Slime(0.5%), Iron Slime(0.5%), Tiger Slime(0.5%), Lava Bat(0.5%), Lava Crab(0.5%), Squid Kid(0.5%), Shadow Brute(0.5%), Shadow Shaman(0.5%), Metal Head(0.5%), Spider(0.5%), Blue Squid(0.5%)",,1
+Dwarf Scroll IV,N/A,"Any Monsterother than Skeleton, Serpent, Wilderness Golem, Carbon Ghost, Iridium Bat, Iridium Crab, or Haunted Skull(0.1%)","Tillingin, The Mines(floor 80+) (0.2%)[1]",1
+Chipped Amphora,Pelican Town(3%),N/A,Artifact Trove,40
+Arrowhead,"Bus Stop(1.6%), Cindersap Forest(1.6%), The Mountain(1.6%)",N/A,Artifact Trove,40
+Ancient Doll,"The Mountain(3%), Bus Stop(2.4%), Cindersap Forest(2.4%), Pelican Town(0.8%)",N/A,"Fishing Treasure Chest, Artifact Trove",60
+Elvish Jewelry,Cindersap Forest(0.8%),N/A,"Fishing Treasure Chest, Artifact Trove",200
+Chewing Stick,"Cindersap Forest(1.5%), The Mountain(1.5%), Pelican Town(0.8%)",Duggy(2%),"Fishing Treasure Chest, Artifact Trove",50
+Ornamental Fan,"The Beach(1.6%), Cindersap Forest(0.7%), Pelican Town(0.6%)",N/A,"Fishing Treasure Chest, Artifact Trove",300
+Dinosaur Egg,The Mountains/Quarry(0.6%),"Dinosaur, Pepper Rexdrop (10%)","Fishing Treasure Chests(0.7-0.8%), Prehistoric Floors in the Skull Cavern, Crane Game in, Movie Theater",350
+Rare Disc,N/A,"Bat, Frost Bat, Lava Bat, Shadow Brute, Shadow Shaman, Shadow Sniper, Spider","Fishing Treasure Chest, Artifact Trove",300
+Ancient Sword,"Cindersap Forest(0.7%), The Mountain(0.6%)",N/A,"Fishing Treasure Chest, Artifact Trove",100
+Rusty Spoon,Pelican Town(4% + 6-11%),N/A,"Fishing Treasure Chest, Tillingin, The Minesor, Skull Cavern, Artifact Trove",25
+Rusty Spur,The Farm(10%),N/A,"Fishing Treasure Chest, Artifact Trove",25
+Rusty Cog,The Mountain(4%),N/A,"Fishing Treasure Chest, Tillingin, The Minesor, Skull Cavern, Artifact Trove",25
+Chicken Statue,The Farm(9%),N/A,"Fishing Treasure Chest, Artifact Trove",50
+Ancient Seed,"Cindersap Forest(0.7%), The Mountain(0.7%)","Bug(0.5%), Cave Fly(0.5%), Grub(0.5%), Mutant Fly(0.5%), Mutant Grub(0.5%)","Fishing Treasure Chest(0.7-0.8%), Artifact Trove(3.7%), Deconstructor",5
+Prehistoric Tool,"Bus Stop(3%), Cindersap Forest(2.1%), The Mountain(2%)",N/A,"Fishing Treasure Chest, Artifact Trove",50
+Dried Starfish,The Beach(8%),N/A,"Fishing Treasure Chest, Artifact Trove",40
+Anchor,The Beach(4%),N/A,"Fishing Treasure Chest, Artifact Trove",100
+Glass Shards,The Beach(7%),N/A,"Fishing Treasure Chest, Artifact Trove",20
+Bone Flute,"Cindersap Forest(0.7%), The Mountain(0.7%), Pelican Town(0.4%)",N/A,"Fishing Treasure Chest, Artifact Trove",100
+Prehistoric Handaxe,"Bus Stop(4%), Cindersap Forest(3%), The Mountain(3%)",N/A,Artifact Trove,50
+Dwarvish Helm,N/A,N/A,"Geode(3%), Omni Geode(1%), Artifact Trove(3.7%), Tillingin, The Mines(floor 1-39) (0.1%)",100
+Dwarf Gadget,N/A,N/A,"Magma Geode(3.8%), Omni Geode(1%), Tillingin, The Mines(floor 40-79) (0.1%), Artifact Trove(3.7%)",200
+Ancient Drum,"Bus Stop(0.7%), Cindersap Forest(0.7%), Pelican Town(0.4%)",N/A,"Frozen Geode(3.33%), Omni Geode(1%), Artifact Trove",100
+Golden Mask,The Desert(3%),N/A,Artifact Trove,500
+Golden Relic,The Desert(6%),N/A,Artifact Trove,250
+Strange Doll,"The Farm(0.08%), The Bus Stop(0.07%), Pelican Town(0.07%), The Beach(0.06%), Cindersap Forest(0.06%), The Mountain(0.06%)",N/A,"Fishing Treasure Chest(0.12%), Tillingin, The Minesor, Skull Cavern(0.03%), Secret Note #17",1000
+Strange Doll,"The Farm(0.08%), The Bus Stop(0.07%), Pelican Town(0.07%), The Beach(0.06%), Cindersap Forest(0.06%), The Mountain(0.06%)",N/A,"Fishing Treasure Chest(0.12%), Tillingin, The Minesor, Skull Cavern(0.03%), Secret Note #18",1000
+Prehistoric Scapula,"Cindersap Forest(3-6%), Pelican Town(0.7%)",Skeleton(0.5%),Bone Node(0.8%),100
+Prehistoric Tibia,"The, Railroad(4-8%), Cindersap Forest(0.6%)",Pepper Rex(30%),Bone Node(0.8%),100
+Prehistoric Skull,The Mountain(0.6% + 3-6%),Haunted Skull(1.3%),Bone Node(0.8%),100
+Skeletal Hand,"The Backwoods(4-8%), The Beach(0.6%)",Haunted Skull(1.3%),Bone Node(0.8%),100
+Prehistoric Rib,"Pelican Town(2.2-4%[1]), The Farm(0.8%)",Pepper Rex(30%),Bone Node(0.8%),100
+Prehistoric Vertebra,Bus Stop(0.7% + 3-5%),Pepper Rex(30%),Bone Node(0.8%),100
+Skeletal Tail,N/A,N/A,"Fishing Treasure Chest, Tillingin, The Minesor, Skull Cavern, Bone Node(0.8%)",100
+Nautilus Fossil,The Beach(1.8%),N/A,"Fishing Treasure Chest, Bone Node(0.8%)",80
+Amphibian Fossil,"Cindersap Forest(0.6%), The Mountain(0.6%)",N/A,"Fishing Treasure Chest, Bone Node(0.8%)",150
+Palm Fossil,"The Desert(7%), Cindersap Forest(0.6% + 3-5%), The Beach(0.6%)",N/A,Bone Node(0.8%),100
+Trilobite,"The Beach(1.7% + 2.3-5%), Cindersap Forest(1.9%), The Mountain(1.8%)",N/A,Bone Node(0.8%),50
+Parrot Egg,N/A,All,"Crates and Barrels, Skull Cavern Treasure Rooms",1000

@@ -1,0 +1,11 @@
+item,purchase_price,sell_price,profit,location
+Pumpkin,100,320,220,Pierre's General Store
+Pumpkin,125,320,195,JojaMart
+Melon,80,250,170,Pierre's General Store
+Melon,100,250,150,JojaMart
+Yam,60,160,100,Pierre's General Store
+Cauliflower,80,175,95,Pierre's General Store
+Fairy Rose,200,290,90,Pierre's General Store
+Yam,75,160,85,JojaMart
+Beet,20,100,80,Oasis
+Cauliflower,100,175,75,JojaMart
